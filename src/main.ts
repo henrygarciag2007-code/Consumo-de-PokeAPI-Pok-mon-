@@ -1,3 +1,5 @@
+// Lógica principal de la Pokedex
+
 import './style.css';
 import type { Pokemon } from './data/pokemon.data';
 import { loadPokemonList, discoverPokemon } from './data/pokemon.data';
