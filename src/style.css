@@ -1,0 +1,105 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #1a1a2e;
+  color: white;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #e94560;
+}
+
+.search-container {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+#search-input {
+  padding: 10px 20px;
+  border-radius: 20px;
+  border: none;
+  font-size: 1rem;
+  width: 300px;
+  outline: none;
+}
+
+#search-btn {
+  padding: 10px 20px;
+  border-radius: 20px;
+  border: none;
+  background-color: #e94560;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+#search-btn:hover {
+  background-color: #c73652;
+}
+
+#pokemon-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 15px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.pokemon-card {
+  border-radius: 10px;
+  padding: 15px;
+  text-align: center;
+  transition: transform 0.2s;
+}
+
+.pokemon-card:hover {
+  transform: scale(1.05);
+}
+
+.discovered {
+  background-color: #16213e;
+  border: 2px solid #e94560;
+}
+
+.undiscovered {
+  background-color: #0f0f0f;
+  border: 2px solid #333;
+  filter: grayscale(100%);
+}
+
+.undiscovered img {
+  opacity: 0.2;
+}
+
+.pokemon-name {
+  text-transform: capitalize;
+  margin-top: 8px;
+  font-weight: bold;
+}
+
+.pokemon-types {
+  font-size: 0.8rem;
+  color: #aaa;
+  margin-top: 4px;
+}
+
+.discovered .pokemon-types {
+  color: #e94560;
+}
+
+img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+}
